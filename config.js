@@ -44,7 +44,7 @@ window.ZAR_CONFIG = {
 
   // Aset lokal bawaan (taruh di folder assets/)
   backgroundUrl: "assets/bg.webp",
-  layerLeafUrl: "assets/layer-leaf.png",
+  layerLeafUrl: "assets/layer-leaf.webp",
 
   events: [
     {
