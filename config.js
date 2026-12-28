@@ -46,6 +46,7 @@ window.ZAR_CONFIG = {
   backgroundUrl: "assets/bg.webp",
   layerLeafUrl: "assets/layer-leaf.webp",
 
+
   events: [
     {
       title: "Tasyakuran Aqiqah & Tasmiyah",
