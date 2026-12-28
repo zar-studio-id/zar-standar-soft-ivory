@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Soft Ivory — Undangan Aqiqah | ZAR STUDIO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=1" />
+</head>
+<body class="locked">
+  <audio id="bgAudio" preload="auto" playsinline loop></audio>
+
+  <div class="device-shell">
+    <!-- ===== SAMPUL 2.5D MINIMALIS MODERN ===== -->
+    <section class="cover" id="cover">
+      <div class="cover-bg" id="coverBg" aria-hidden="true"></div>
+      <div class="cover-veil" aria-hidden="true"></div>
+      <div class="cover-arch-frame" aria-hidden="true"></div>
+      <img class="layer-img l-cover-tr" id="layerCoverTr" src="assets/layer-leaf.png" alt="" aria-hidden="true" />
+      <img class="layer-img l-cover-bl" id="layerCoverBl" src="assets/layer-leaf.png" alt="" aria-hidden="true" />
+
+      <div class="cover-inner">
+        <p class="eyebrow" id="coverType">Aqiqah &amp; Tasmiyah</p>
+        <div class="thin-rule"></div>
+        <h1 class="cover-name" id="coverName">Nama Bayi</h1>
+        <p class="cover-date" id="coverDate">18 . 07 . 2027</p>
+
+        <div class="guest-box">
+          <p class="guest-lbl">Kepada Yth.</p>
+          <p class="guest-name" id="guestName">Tamu Undangan</p>
+        </div>
+
+        <button class="btn-solid" id="openBtn" type="button">Buka Undangan</button>
+      </div>
+    </section>
+
+    <!-- ===== KONTEN UTAMA ===== -->
+    <main class="main" id="main">
+      <!-- HALAMAN 1: HERO (BERSIH TANPA COUNTDOWN) -->
+      <section class="band band-hero" id="homeSection">
+        <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+        <div class="hero-veil" aria-hidden="true"></div>
+        <img class="layer-img l-hero-tr" id="layerHeroTr" src="assets/layer-leaf.png" alt="" aria-hidden="true" />
+        <img class="layer-img l-hero-bl" id="layerHeroBl" src="assets/layer-leaf.png" alt="" aria-hidden="true" />
+
+        <div class="inner hero-inner anim reveal-up">
+          <p class="eyebrow" id="heroType">Tasyakuran Aqiqah</p>
+          <div class="photo-circle" id="heroPhotoWrap">
+            <img id="babyPhotoHero" src="" alt="Foto Anak" />
+          </div>
+          <h2 class="hero-name" id="heroName">Nama Bayi</h2>
+          <div class="thin-rule"></div>
+          <p class="hero-date" id="heroDate">Minggu, 18 Juli 2027</p>
+          <p class="hero-parent" id="heroParents">Putra / Putri dari Bapak Nama Ayah &amp; Ibu Nama Ibu</p>
+        </div>
+      </section>
+
+      <!-- HALAMAN 2: COUNTDOWN TERPISAH (JENDELA LENGKUNG UNIK SOFT IVORY) -->
+      <section class="band band-countdown" id="countdownSection">
+        <div class="cd-arch-window anim reveal-scale" aria-hidden="true">
+          <img class="cd-bg-img" id="countdownBgImg" src="" alt="" loading="lazy" />
+          <div class="cd-scrim"></div>
+        </div>
+        <div class="inner cd-inner anim reveal-up">
+          <p class="eyebrow light">Menuju Hari Acara</p>
+          <h2 class="sec-title light">Hitung Mundur</h2>
+          <p class="cd-date" id="cdDate">Minggu, 18 Juli 2027</p>
+          <div class="countdown">
+            <div class="cd-box anim reveal-up d1"><strong id="cdD">00</strong><span>Hari</span></div>
+            <div class="cd-box anim reveal-up d2"><strong id="cdH">00</strong><span>Jam</span></div>
+            <div class="cd-box anim reveal-up d3"><strong id="cdM">00</strong><span>Menit</span></div>
+            <div class="cd-box anim reveal-up d4"><strong id="cdS">00</strong><span>Detik</span></div>
+          </div>
+          <a class="btn-light" id="calBtn" href="#" target="_blank" rel="noopener noreferrer">Simpan Tanggal</a>
+        </div>
+      </section>
+
+      <!-- AYAT AL-QUR'AN & DOA -->
+      <section class="band band-pearl">
+        <div class="arch-halo" aria-hidden="true"></div>
+        <div class="inner anim reveal-up">
+          <p class="quote-arabic" id="quoteArabic" lang="ar" dir="rtl"></p>
+          <p class="quote-txt" id="quoteText"></p>
+          <div class="thin-rule"></div>
+          <p class="quote-src" id="quoteSource"></p>
+        </div>
+      </section>
+
+      <!-- PROFIL ANAK -->
+      <section class="band band-ivory" id="profileSection">
+        <img class="layer-img l-profile-tr" id="layerProfileTr" src="assets/layer-leaf.png" alt="" aria-hidden="true" />
+        <div class="inner">
+          <p class="eyebrow anim reveal-up">Profil Anak</p>
+          <h2 class="sec-title anim reveal-up d1">Tasmiyah</h2>
+          <div class="profile-card anim reveal-up d2">
+            <div class="portrait-arch" id="profilePhotoWrap">
+              <img id="babyPhotoProfile" src="" alt="Foto Anak" loading="lazy" />
+            </div>
+            <h3 class="baby-full" id="babyFullName">Nama Lengkap Anak</h3>
+            <p class="lead" id="babyOrder">Putra / Putri dari</p>
+            <p class="parents-line" id="parentsLine">Bapak Nama Ayah &amp; Ibu Nama Ibu</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- WAKTU & LOKASI ACARA -->
+      <section class="band band-taupe" id="eventsSection">
+        <div class="inner">
+          <p class="eyebrow anim reveal-up">Waktu &amp; Tempat</p>
+          <h2 class="sec-title anim reveal-up d1">Rangkaian Acara</h2>
+          <div class="events-list" id="eventsList"></div>
+        </div>
+      </section>
+
+      <!-- GALERI POLAROID STRIP (KOLASE UNIK SOFT IVORY) -->
+      <section class="band band-ivory" id="gallerySection">
+        <div class="inner">
+          <p class="eyebrow anim reveal-up">Momen Hangat</p>
+          <h2 class="sec-title anim reveal-up d1">Galeri</h2>
+          <div class="polaroid-strip" id="galleryGrid"></div>
+        </div>
+      </section>
+
+      <!-- TANDA KASIH (TANPA NO. WA KLIEN) -->
+      <section class="band band-pearl" id="giftSection">
+        <div class="inner anim reveal-up">
+          <p class="eyebrow">Tanda Kasih</p>
+          <h2 class="sec-title">Amplop Digital</h2>
+          <p class="lead">Doa restu dan kehadiran Anda merupakan karunia terindah bagi keluarga kami.</p>
+          <button class="btn-solid" id="giftToggle" type="button">Lihat Rekening</button>
+          <div class="gift-drawer" id="giftDrawer"></div>
+        </div>
+      </section>
+
+      <!-- RSVP & UCAPAN -->
+      <section class="band band-ivory" id="rsvpSection">
+        <div class="inner anim reveal-up">
+          <p class="eyebrow">Buku Tamu</p>
+          <h2 class="sec-title">RSVP &amp; Ucapan</h2>
+          <div class="stat-row">
+            <div class="stat ok"><strong id="cHadir">0</strong><span>Hadir</span></div>
+            <div class="stat maybe"><strong id="cRagu">0</strong><span>Belum Pasti</span></div>
+            <div class="stat no"><strong id="cTidak">0</strong><span>Tidak Hadir</span></div>
+          </div>
+          <form class="rsvp-form" id="rsvpForm">
+            <input type="text" id="wName" placeholder="Nama Anda" required />
+            <select id="wAtt">
+              <option value="Hadir">Hadir</option>
+              <option value="Belum Pasti">Belum Pasti</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select>
+            <textarea id="wMsg" rows="3" placeholder="Tulis doa terbaik..." required></textarea>
+            <button class="btn-solid" type="submit" id="wSubmit">Kirim Ucapan</button>
+          </form>
+          <div class="wish-list" id="wishList"></div>
+        </div>
+      </section>
+
+      <!-- PENUTUP -->
+      <section class="band band-closing">
+        <div class="arch-halo closing" aria-hidden="true"></div>
+        <img class="layer-img l-closing-bl" id="layerClosingBl" src="assets/layer-leaf.png" alt="" aria-hidden="true" />
+        <div class="inner anim reveal-up">
+          <p class="lead">Merupakan kebahagiaan bagi kami atas kehadiran dan doa restu Bapak/Ibu/Saudara/i.</p>
+          <div class="thin-rule"></div>
+          <p class="closing-parents" id="closingParents">Bapak Nama Ayah &amp; Ibu Nama Ibu</p>
+          <p class="closing-sub">Kami yang berbahagia</p>
+          <footer class="brand-foot">
+            <a id="brandIg" href="https://instagram.com/zar.studio.id" target="_blank" rel="noopener noreferrer">ZAR STUDIO</a>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div class="lb" id="lb" aria-hidden="true">
+      <button class="lb-close" id="lbClose" type="button" aria-label="Tutup">×</button>
+      <img id="lbImg" src="" alt="Preview" />
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+    <button class="fab-music" id="musicBtn" type="button" aria-label="Musik">♪</button>
+
+    <!-- BOTTOM NAV (PAKET STANDAR) -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="Navigasi Undangan">
+      <a href="#homeSection" class="active"><span>Home</span></a>
+      <a href="#profileSection"><span>Profil</span></a>
+      <a href="#eventsSection"><span>Acara</span></a>
+      <a href="#gallerySection"><span>Galeri</span></a>
+      <a href="#giftSection"><span>Kado</span></a>
+      <a href="#rsvpSection"><span>RSVP</span></a>
+    </nav>
+  </div>
+
+  <script src="config.js?v=1"></script>
+  <script src="script.js?v=1"></script>
+</body>
+</html>
